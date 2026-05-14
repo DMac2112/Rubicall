@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact RubiCall | Property Management &amp; Cleaning Belfast</title>
+  <meta name="description" content="Get in touch with RubiCall for a free property evaluation. Call, WhatsApp, email or fill in our contact form. Serving Belfast &amp; Greater Belfast." />
+  <link rel="canonical" href="https://www.rubicall.co.uk/contact" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar__left">
+        <span class="topbar__item">📞 <a href="tel:+447938571368">07938571368</a></span>
+        <span class="topbar__item">✉️ <a href="mailto:contact@rubicall.co.uk">contact@rubicall.co.uk</a></span>
+      </div>
+      <div class="topbar__right">
+        <a href="https://www.facebook.com/RubiCallCleaningServices/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://wa.me/+447938571368" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav" id="main-nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">
+        <img src="img/symbol.png" alt="R" class="nav__logo-icon" />
+        RubiCall
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="management.html">Property Management</a>
+        <a href="cleaning.html">Cleaning Services</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="btn btn--primary nav__cta">Get a Free Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <span class="section-label" style="background:rgba(77,184,232,0.2); color:var(--sky);">Get in Touch</span>
+      <h1>Let's Talk About<br>Your Property</h1>
+      <p>Get a free, no-obligation evaluation. We'll recommend exactly the right service for your needs — no pressure, no signing fee.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid" id="methods-of-contact">
+        <!-- Contact Methods -->
+        <div>
+          <span class="section-label">How to Reach Us</span>
+          <h2 style="margin-bottom:1.5rem;">Multiple Ways to Connect</h2>
+
+          <div class="contact-method">
+            <div class="contact-method__icon blue">📞</div>
+            <div>
+              <h4>Phone / WhatsApp</h4>
+              <a href="tel:+447938571368">07938571368</a>
+              <p>Call or text any time — we aim to respond quickly.</p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method__icon green">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:contact@rubicall.co.uk">contact@rubicall.co.uk</a>
+              <p>Send us a message and we'll get back to you promptly.</p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method__icon blue">💬</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/+447938571368" target="_blank" rel="noopener">Chat on WhatsApp →</a>
+              <p>Our preferred quick-contact method for fast responses.</p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method__icon green">📘</div>
+            <div>
+              <h4>Facebook</h4>
+              <a href="https://www.facebook.com/RubiCallCleaningServices/" target="_blank" rel="noopener">RubiCall on Facebook →</a>
+              <p>Message us via Facebook or check our latest reviews.</p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method__icon blue">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>PO Box 59a Castlereagh Road, Belfast, BT5 5FB</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="form-card">
+          <h3 style="margin-bottom:0.5rem; color:var(--navy);">Send Us a Message</h3>
+          <p style="margin-bottom:1.5rem; font-size:0.9rem;">Fill in the form and we'll be in touch within 24 hours.</p>
+
+          <form action="https://formspree.io/f/contact@rubicall.co.uk" method="POST" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" required placeholder="John Smith" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="john@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="07xxx xxxxxx" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In *</label>
+              <select id="service" name="service" required>
+                <option value="">— Select a service —</option>
+                <option value="property-management">Property Management</option>
+                <option value="regular-cleaning">Regular Cleaning</option>
+                <option value="deep-cleaning">Deep Cleaning</option>
+                <option value="airbnb-cleaning">AirBnB Cleaning</option>
+                <option value="carpet-cleaning">Carpet Cleaning</option>
+                <option value="commercial-cleaning">Commercial Cleaning</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required placeholder="Tell us a bit about your property and what you need..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo"><img src="img/symbol.png" alt="R" class="nav__logo-icon" style="width:32px;height:32px;font-size:0.85rem;" />RubiCall</div>
+          <p>Belfast's trusted property management &amp; cleaning company.</p>
+          <div class="footer__socials">
+            <a href="https://www.facebook.com/RubiCallCleaningServices/" target="_blank" rel="noopener" class="footer__social-link">f</a>
+            <a href="https://wa.me/+447938571368" target="_blank" rel="noopener" class="footer__social-link">💬</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="management.html">Property Management</a></li>
+            <li><a href="cleaning.html">Cleaning Services</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <div class="footer__contact-item">📞 <a href="tel:+447938571368">07938571368</a></div>
+          <div class="footer__contact-item">✉️ <a href="mailto:contact@rubicall.co.uk">contact@rubicall.co.uk</a></div>
+          <div class="footer__contact-item">📍 PO Box 59a Castlereagh Road, Belfast, BT5 5FB</div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 RubiCall. All rights reserved.</span>
+        <span>Made in Belfast 🇬🇧</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/+447938571368" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+  <script src="js/main.js"></script>
+</body>
+</html>
